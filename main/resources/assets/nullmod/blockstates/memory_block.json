@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "nullmod:block/memory_block" }
+  }
+}

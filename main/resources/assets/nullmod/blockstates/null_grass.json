@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "nullmod:block/null_grass"
+    }
+  }
+}

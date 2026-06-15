@@ -1,0 +1,16 @@
+{
+  "type": "nullmod:corruption",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "structure_overrides": [],
+      "layers": [
+        {"height": 100, "block": "minecraft:bedrock"}
+      ]
+    },
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "nullmod:corruption"
+    }
+  }
+}

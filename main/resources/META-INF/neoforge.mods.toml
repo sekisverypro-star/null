@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[2,)"
+license="MIT"
+
+[[mods]]
+modId="nullmod"
+version="1.1.1"
+displayName="NULL"
+description="I've got my eyes on you"
+
+[[dependencies.nullmod]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.222,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nullmod]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.22)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.nullmod]]
+modId="architectury"
+type="required"
+versionRange="[13,21)"
+ordering="AFTER"
+side="BOTH"
+
+# Nostalgic Tweaks - OPTIONAL dependency (remove from here, install manually if wanted)
+# Keeping modId for reference only - not loading as dependency
+
+[[dependencies.nullmod]]
+modId="moremcmeta"
+type="optional"
+versionRange="[4.5.2,)"
+ordering="NONE"
+side="CLIENT"

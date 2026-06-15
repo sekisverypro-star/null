@@ -1,0 +1,24 @@
+{
+  "display": {
+    "title": "null",
+    "description": "null",
+    "icon": {
+      "item": "minecraft:air"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "null": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["nullmod:fractured_blade"]
+          }
+        ]
+      }
+    }
+  }
+}

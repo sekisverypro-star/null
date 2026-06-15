@@ -1,0 +1,13 @@
+{
+  "type": "nullmod:void",
+  "generator": {
+    "type": "minecraft:flat",
+    "settings": {
+      "structure_overrides": [],
+      "layers": [
+        { "block": "minecraft:bedrock", "height": 1 }
+      ],
+      "biome": "minecraft:the_void"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "nullmod:block/corrupt_block"
+    }
+  }
+}

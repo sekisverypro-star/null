@@ -1,0 +1,46 @@
+# Custom splashes for nullmod
+# Each line is a splash text that will appear on the title screen
+# Lines starting with # are comments
+
+\u00a74null
+\u00a7cnull
+\u00a76null
+\u00a7enull
+\u00a70null
+\u00a71null
+\u00a72null
+\u00a73null
+\u00a75null
+\u00a77null
+\u00a78null
+\u00a79null
+\u00a7anull
+\u00a7bnull
+\u00a7dnull
+\u00a7fnull
+\u00a7lnull
+\u00a7onull
+\u00a7rnull
+\u00a7knull
+\u00a7mnull
+\u00a7nnull
+\u00a7qnull
+\u00a7snull
+\u00a7tnull
+\u00a7unull
+\u00a7xnull
+\u00a7ynull
+\u00a7znull
+\u00a7Lnull
+\u00a7Onull
+\u00a7Rnull
+\u00a7Knull
+\u00a7Mnull
+\u00a7Nnull
+\u00a7Qnull
+\u00a7Snull
+\u00a7Tnull
+\u00a7Unull
+\u00a7Xnull
+\u00a7Ynull
+\u00a7Znull
